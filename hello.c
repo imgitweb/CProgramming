@@ -2,6 +2,8 @@
 
 int main()
 {
-    printf("Hello World");
+    int a = 10, b = 20;
+    int c = a + b;
+    printf("Sum = %d", c);
     return 0;
 }
